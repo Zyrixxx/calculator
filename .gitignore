@@ -1,0 +1,17 @@
+# Compiled binaries
+main
+*.out
+*.exe
+
+# Build and debug output
+*.o
+*.obj
+*.dSYM/
+build/
+cmake-build-*/
+
+# macOS
+.DS_Store
+
+# VS Code generated files
+.vscode/ipch/
